@@ -6,6 +6,7 @@ enum weekDays{
     Friday = "Thu sau",
     Saturday = "Thu bay",
     Sunday = "Chu nhat",
+    day = "zero",
 }
 
 for(let day of Object.values(weekDays)){
